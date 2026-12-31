@@ -1,2 +1,3 @@
 # brandnewbros
-Journal with God
+
+Journal with God: https://inkwangsong.github.io/brandnewbros/
